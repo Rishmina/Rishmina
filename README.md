@@ -1,7 +1,7 @@
 # Hi, I'm Rishmina Sherin 👋
 
 ### AI Developer | Vibe Coder | Full-Stack Engineer | Team Lead
-📍 Dubai, UAE | 💼 Open to Opportunities
+📍 Dubai, UAE | Open to Opportunities
 
 ---
 
